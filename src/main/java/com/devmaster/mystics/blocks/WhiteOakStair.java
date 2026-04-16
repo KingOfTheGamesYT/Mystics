@@ -1,12 +1,9 @@
 package com.devmaster.mystics.blocks;
 
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.state.BlockState;
 
-import net.minecraft.block.BlockState;
-import net.minecraft.block.StairsBlock;
-
-
-
-public class WhiteOakStair extends StairsBlock {
+public class WhiteOakStair extends StairBlock {
 
     public WhiteOakStair(BlockState state, Properties properties) {
         super(state, properties);

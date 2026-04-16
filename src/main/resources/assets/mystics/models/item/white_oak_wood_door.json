@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mystics:items/white_oak_wood_door"
+    "layer0": "mystics:item/white_oak_wood_door"
   }
 }

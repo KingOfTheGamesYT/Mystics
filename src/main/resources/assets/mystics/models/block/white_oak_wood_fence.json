@@ -1,6 +1,6 @@
 {
   "parent": "block/fence_inventory",
   "textures": {
-    "texture": "mystics:blocks/white_oak_wood"
+    "texture": "mystics:block/white_oak_wood"
   }
 }

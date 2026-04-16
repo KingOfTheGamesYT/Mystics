@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mystics:white_oak_door",
+    "mystics:white_oak_wood_fence",
+    "mystics:white_oak_planks",
+    "mystics:white_oak_wood_slab",
+    "mystics:white_oak_stairs",
+    "mystics:white_oak_wood",
+    "mystics:stripped_white_oak_log",
+    "mystics:white_oak_log"
+  ]
+}
